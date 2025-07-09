@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="wkj_aI5Jm-6moO_BsgkJfUhqNjh9P5Hv65OS_7yzhgw" />
-  <title>Dr. Chidiebere Emmanuel Okechukwu Biography</title>
 </head>
 <body>
   <h1>Dr. Chidiebere Emmanuel Okechukwu, PhD, FRSPH</h1>
