@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+!["Dr. Chidiebere Emmanuel Okechukwu, expert in echocardiography and public health, wearing a blue sweater and smiling at the Barbican waterfront in Plymouth, UK, with moored boats in the background"](https://upload.wikimedia.org/wikipedia/commons/c/ca/Chidiebere_Okechukwu.jpg)<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
